@@ -4,15 +4,28 @@ Hi there! I’m Shubham , a dynamic DevOps Engineer in empowering businesses thr
 
 🚀 My Professional Journey
 
-DevOps Expertise: Specializing in Infrastructure as Code (IaC), CI/CD pipelines, cloud-native solutions, and container orchestration. My mission is to create reliable, efficient, and scalable infrastructure tailored to the needs of modern applications.
+Infrastructure as Code (IaC): Terraform automation for repeatable, production‑ready deployments.
+
+CI/CD Pipelines: Jenkins & GitHub Actions for seamless build, test, and deploy workflows.
+
+Cloud‑Native Solutions: Kubernetes (EKS) with PVC, StatefulSets, HPA, and secret management.
+
+Troubleshooting: Skilled at debugging IAM , CSI driver health, and Docker/ECR authentication issues.
 
 shubham's github statsTop Langs
 
-DevOps Stack: Jenkins, Docker, Kubernetes, Terraform, Ansible, GitHub Actions
+DevOps Stack: Jenkins, Docker, Kubernetes, Terraform, GitHub Actions
+
 Cloud Platforms: AWS
+
 Languages: Python, YAML
+
 Monitoring: Prometheus, Grafana, Datadog
+
 Version Control: Git, GitHub
+
 🌟 What Sets Me Apart
 
-Leadership with Vision: I lead by example, fostering collaboration and innovation within my teams and students to achieve excellence.
+Solution‑Oriented: Focused on reliability, efficiency, and security in every deployment.
+
+Leadership & Mentorship: Guides teams and students toward DevOps best practices.
